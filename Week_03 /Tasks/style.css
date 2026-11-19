@@ -1,0 +1,23 @@
+
+body {
+    background-color: black;
+    color: hotpink;
+    font-family: 'Times New Roman', Times, serif;
+    text-align: center;
+}
+
+h1 {
+    font-size: 60px;
+    color: pink;
+    font-style: italic;
+}
+
+h2 {
+    font-size: 35px;
+    color: white;
+}
+
+p {
+    font-size: 22px;
+    color: hotpink;
+}
