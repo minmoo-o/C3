@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jasmine Franklin Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- FULL PAGE STAR BACKGROUND -->
+
+    <div class="star-background" aria-hidden="true">
+        <pre class="typed-star star-one"></pre>
+        <pre class="typed-star star-two"></pre>
+        <pre class="typed-star star-three"></pre>
+        <pre class="typed-star star-four"></pre>
+        <pre class="typed-star star-five"></pre>
+        <pre class="typed-star star-six"></pre>
+    </div>
+
+
+    <!-- HEADER -->
+
+    <header>
+        <h2>JASMINE FRANKLIN</h2>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#work">Work</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <button id="theme-toggle" type="button">
+            Switch to dark mode
+        </button>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <section class="hero">
+
+        <div class="intro">
+
+            <h1>Jasmine Franklin</h1>
+
+            <h2>Creative Computing · London</h2>
+
+            <p id="typed-text"></p>
+
+        </div>
+
+        <img src="Images/image_01.jpeg"
+             alt="Portrait of Jasmine Franklin">
+
+    </section>
+
+
+    <!-- ABOUT SECTION -->
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <p>
+            I am a Creative Computing BSc student at UAL,
+            interested in exploring the relationship between
+            code, digital media and creative thinking.
+            I enjoy using technology to communicate ideas,
+            tell stories and explore complex concepts.
+        </p>
+
+    </section>
+
+
+    <!-- WORK SECTION -->
+
+    <section id="work">
+
+        <h2>Selected Work</h2>
+
+        <div class="projects">
+
+            <div class="project">
+                <h3>Area 1</h3>
+                <p>Project information coming soon.</p>
+            </div>
+
+            <div class="project">
+                <h3>Area 2</h3>
+                <p>Project information coming soon.</p>
+            </div>
+
+            <div class="project">
+                <h3>Area 3</h3>
+                <p>Project information coming soon.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+
+    <footer id="contact">
+
+        <p>Jasmine Franklin · UAL · London</p>
+
+        <p>Quote</p>
+
+    </footer>
+
+
+    <script>
+
+        // LIGHT AND DARK MODE
+
+        const themeButton = document.getElementById("theme-toggle");
+
+        themeButton.addEventListener("click", function() {
+
+            document.body.classList.toggle("dark-mode");
+
+            if (document.body.classList.contains("dark-mode")) {
+                themeButton.textContent = "Switch to light mode";
+            } else {
+                themeButton.textContent = "Switch to dark mode";
+            }
+
+        });
+
+
+        // TYPEWRITER INTRODUCTION
+
+        const text = "A creative mind exploring the spaces between technology, art and spiritual human experience.";
+
+        const typedText = document.querySelector("#typed-text");
+
+        const letters = text.split("");
+
+        let index = 0;
+
+        const typing = setInterval(function() {
+
+            if (index < letters.length) {
+
+                typedText.textContent += letters[index];
+
+                index++;
+
+            } else {
+
+                clearInterval(typing);
+
+            }
+
+        }, 60);
+
+
+        // TYPING STAR BACKGROUND
+
+        const star = `
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⡄⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣼⡇⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⢄⣴⣾⣿⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⣤⣤⣤⣀⣀⣀⣀⣀⣀⣀⣶⡷⠋⣸⣾⣥⣤⣤⣤⣤⣤⣤⣤⣤⣤⡤
+⠀⠀⠀⠀⠀⠀⠘⢿⣿⣿⡛⠛⠛⠛⠛⠛⠋⠀⠀⠛⠛⠛⠛⠛⠛⣻⣿⡿⠿⠛⠋⠁
+⠀⠀⠀⠀⠀⠀⠀⠀⠹⣿⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⣀⣠⣶⠶⠟⠋⠁⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⠀⠀⣸⣿⠟⠃⠀⠀⠀⠀⣰⣤⠾⠛⠉⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⠀⠀⣠⣾⠟⠁⣀⣴⣴⣆⠀⢀⣿⠇⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⠀⠀⣠⣾⣟⣥⣶⡿⠟⠛⢷⣿⣷⣾⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⠀⠀⣠⣿⣿⡿⠟⠋⠀⠀⠀⠀⠀⠻⣿⣾⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠀⣠⠾⠛⠉⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠘⠟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+⠈⠁⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
+`;
+
+        const stars = document.querySelectorAll(".typed-star");
+
+        stars.forEach(function(typedStar, starNumber) {
+
+            const starLetters = star.split("");
+
+            let starIndex = 0;
+
+            const speeds = [5, 12, 18, 8, 15, 10];
+
+            const starTyping = setInterval(function() {
+
+                if (starIndex < starLetters.length) {
+
+                    typedStar.textContent += starLetters[starIndex];
+
+                    starIndex++;
+
+                } else {
+
+                    clearInterval(starTyping);
+
+                }
+
+            }, speeds[starNumber]);
+
+        });
+
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+

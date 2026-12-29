@@ -1,0 +1,393 @@
+
+/* GENERAL PAGE STYLING */
+
+body {
+    background-color: whitesmoke;
+    color: navy;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 30px;
+    position: relative;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+
+/* FULL PAGE STAR BACKGROUND */
+
+.star-background {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.typed-star {
+    position: absolute;
+    font-family: monospace;
+    line-height: 1.2;
+    white-space: pre;
+    color: navy;
+    margin: 0;
+}
+
+
+/* STAR POSITIONS AND SIZES */
+
+.star-one {
+    font-size: 13px;
+    top: 2%;
+    left: 3%;
+    opacity: 0.3;
+    transform: rotate(-8deg);
+}
+
+.star-two {
+    font-size: 7px;
+    top: 12%;
+    right: 5%;
+    opacity: 0.4;
+    transform: rotate(12deg);
+}
+
+.star-three {
+    font-size: 10px;
+    top: 35%;
+    left: 65%;
+    opacity: 0.25;
+    transform: rotate(8deg);
+}
+
+.star-four {
+    font-size: 6px;
+    top: 55%;
+    left: 8%;
+    opacity: 0.4;
+    transform: rotate(-15deg);
+}
+
+.star-five {
+    font-size: 9px;
+    top: 72%;
+    right: 3%;
+    opacity: 0.3;
+    transform: rotate(10deg);
+}
+
+.star-six {
+    font-size: 8px;
+    top: 88%;
+    left: 40%;
+    opacity: 0.35;
+    transform: rotate(-5deg);
+}
+
+
+/* KEEP WEBSITE CONTENT ABOVE STARS */
+
+header,
+.hero,
+#about,
+#work,
+footer {
+    position: relative;
+    z-index: 1;
+}
+
+
+/* HEADER AND NAVIGATION */
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+nav a {
+    color: navy;
+    text-decoration: none;
+    margin: 10px;
+}
+
+
+/* HEADINGS AND PARAGRAPHS */
+
+h1 {
+    font-size: 45px;
+    font-weight: normal;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* THEME BUTTON */
+
+button {
+    background-color: navy;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+/* DARK MODE */
+
+body.dark-mode {
+    background-color: #20212b;
+    color: #f2eee5;
+}
+
+body.dark-mode nav a {
+    color: #f2eee5;
+}
+
+body.dark-mode .project {
+    background-color: #38394a;
+    color: #f2eee5;
+}
+
+body.dark-mode button {
+    background-color: #f2eee5;
+    color: #20212b;
+}
+
+body.dark-mode .typed-star {
+    color: #d8c9ff;
+}
+
+
+/* HERO SECTION */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 50px;
+}
+
+.intro {
+    max-width: 450px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* TYPEWRITER CURSOR */
+
+#typed-text::after {
+    content: "|";
+    animation: blink 0.8s steps(1) infinite;
+}
+
+@keyframes blink {
+
+    50% {
+        opacity: 0;
+    }
+
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 40px;
+    max-width: 700px;
+}
+
+
+/* PROJECTS SECTION */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project {
+    background-color: white;
+    color: navy;
+    padding: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px;
+}
+
+
+/* TABLET SCREEN */
+
+@media (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #about {
+        padding: 25px;
+    }
+
+    .star-one {
+        font-size: 10px;
+    }
+
+    .star-three {
+        font-size: 8px;
+    }
+
+}
+
+
+/* MOBILE SCREEN */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero img {
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    #about {
+        padding: 15px;
+    }
+
+    .star-one {
+        font-size: 8px;
+        left: 1%;
+    }
+
+    .star-two {
+        font-size: 5px;
+        right: 1%;
+    }
+
+    .star-three {
+        font-size: 6px;
+        left: 65%;
+    }
+
+    .star-four {
+        font-size: 4px;
+        left: 2%;
+    }
+
+    .star-five {
+        font-size: 6px;
+        right: 0;
+    }
+
+    .star-six {
+        font-size: 5px;
+        left: 35%;
+    }
+
+}
+
+
+/* SMALL MOBILE SCREEN */
+
+@media (max-width: 400px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 10px 0;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 15px 5px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .project {
+        padding: 18px;
+    }
+
+}
+
+
+
+
+
+
