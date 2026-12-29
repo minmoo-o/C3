@@ -1,0 +1,240 @@
+
+body {
+    background-color: whitesmoke;
+    color: navy;
+    font-family: Georgia, serif;
+    margin: 0;
+    padding: 30px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    gap: 15px;
+}
+
+nav a {
+    color: navy;
+    text-decoration: none;
+    margin: 10px;
+}
+
+h1 {
+    font-size: 45px;
+    font-weight: normal;
+}
+
+h2 {
+    font-weight: normal;
+}
+
+p {
+    font-family: Arial, sans-serif;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+
+/* Light & Dark Mode */
+
+button {
+    background-color: navy;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover {
+    opacity: 0.8;
+}
+
+
+/* DARK MODE COLOURS */
+
+body.dark-mode {
+    background-color: #20212b;
+    color: #f2eee5;
+}
+
+body.dark-mode nav a {
+    color: #f2eee5;
+}
+
+body.dark-mode .project {
+    background-color: #38394a;
+    color: #f2eee5;
+}
+
+body.dark-mode button {
+    background-color: #f2eee5;
+    color: #20212b;
+}
+
+
+/* INTRODUCTION SECTION */
+
+.hero {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+    padding: 50px;
+}
+
+.intro {
+    max-width: 450px;
+}
+
+.hero img {
+    width: 100%;
+    max-width: 350px;
+    height: auto;
+    border-radius: 10px;
+}
+
+
+/* ABOUT SECTION */
+
+#about {
+    padding: 40px;
+    max-width: 700px;
+}
+
+
+/* PROJECTS SECTION */
+
+.projects {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.project {
+    background-color: white;
+    color: navy;
+    padding: 25px;
+}
+
+
+/* FOOTER */
+
+footer {
+    text-align: center;
+    padding: 40px;
+}
+
+
+/* TABLET DESIGN */
+
+@media screen and (max-width: 900px) {
+
+    body {
+        padding: 20px;
+    }
+
+    header {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 35px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        padding: 25px;
+    }
+
+    .projects {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    #about {
+        padding: 25px;
+    }
+
+}
+
+
+/* MOBILE DESIGN */
+
+@media screen and (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    header {
+        flex-direction: column;
+    }
+
+    nav {
+        margin-top: 15px;
+    }
+
+    .hero {
+        grid-template-columns: 1fr;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .hero img {
+        margin: auto;
+    }
+
+    .intro {
+        margin: auto;
+    }
+
+    h1 {
+        font-size: 30px;
+    }
+
+    .projects {
+        grid-template-columns: 1fr;
+    }
+
+    #about {
+        padding: 15px;
+    }
+
+}
+
+
+/* SMALL MOBILE DESIGN */
+
+@media screen and (max-width: 400px) {
+
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 10px 0;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    .hero {
+        padding: 15px 5px;
+    }
+
+    h1 {
+        font-size: 27px;
+    }
+
+    .project {
+        padding: 18px;
+    }
+
+}
+
+
