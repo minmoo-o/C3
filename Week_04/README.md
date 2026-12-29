@@ -37,14 +37,14 @@ Please note your final website needs to be responsive.
 
 # Website Development – Technical Progress
 
-![alt text](../Images/Image_01.jpeg)
+![alt text](Images/Image_01.jpeg)
 ^ This image shows my Figma Prototype layout for my website, I had difficulty changing the image in the HTML version of 
 
 So far, I have developed the main structure of my personal portfolio website using HTML and CSS in Visual Studio Code. I started by separating the code into two files, `index.html` and `style.css`, which allowed me to manage the webpage content and visual styling independently.
 
 In my HTML, I used elements such as `<header>`, `<nav>`, `<section>` and `<footer>` to organise the different areas of the website. I created a navigation bar with anchor links to the About, My Work and Contact sections. I also added a section containing my personal introduction and portrait image, followed by an About Me section and a Selected Work section displaying three creative projects.
 
-![alt text](../Images/Image_02.jpeg)
+![alt text](Images/Image_02.jpeg)
 ^ This screenshot was before I had added the photograph of myself and more text
 
 For the CSS file, I established a consistent visual identity using a neutral background, muted colours and serif typography to make it easy to read and therefore more accessible. I used properties such as `font-size`, `line-height`, `margin`, `padding` and `text-align` to control typography, spacing and alignment.
@@ -53,7 +53,7 @@ I introduced CSS Grid using `display: grid` and `grid-template-columns` to organ
 
 To make the website responsive, I added media queries at 900px and 600px. These adjust the layout for tablet and mobile screens by changing the number of columns, reducing font sizes and stacking content vertically. I included the viewport meta tag so the webpage scales correctly on mobile devices.
 
-![alt text](../Images/Image_03.jpeg)
+![alt text](Images/Image_03.jpeg)
 
 I have also been working on linking my portrait image through the HTML `img` element and its `src` and `alt` attributes. I am continuing to check the image file path and test the layout across different screen sizes.
 
@@ -167,7 +167,7 @@ body {
 ```
 ^ This section of my code controls the overall appearance of the website. The background-color used a whiteSmoke background, while colour sets the main text colour to a dark earthy green.
 
-![alt text](../Images/Image_04.jpeg)
+![alt text](Images/Image_04.jpeg)
 ^ The font-family uses Georgia as the main typeface. margin: 0 removes the browser's default outer spacing, and padding: 30px adds space between the content and the edges of the page.
 
 ```
